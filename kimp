@@ -1,0 +1,13 @@
+clang++ main.cpp \
+-std=c++17 \
+-I/opt/homebrew/include \
+-L/opt/homebrew/lib \
+-lpqxx -lpq \
+-ltgbot \
+-lfmt \
+-lcurl \
+-lssl -lcrypto \
+-o bot
+
+
+./bot
